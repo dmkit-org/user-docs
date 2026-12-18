@@ -21,7 +21,7 @@ Campaigns are private to your account. No other user can see or access your camp
 
 These campaign-level entities are accessible from the sidebar when you are inside a campaign.
 
-**Factions** group Characters and represent guilds, cults, governments, or any organisation. Each faction has a disposition toward the party.
+**Factions** group Characters and represent guilds, cults, governments, or any organisation. Each faction has a name, an optional description, and a disposition toward the party (`friendly`, `neutral`, `hostile`, or `unknown`). You can assign a Character to a faction — assigning them to a new faction automatically replaces the previous one. Deleting a faction removes it and clears the faction membership of all its Characters.
 
 **Quests** track story objectives. A quest has a status (active, completed, failed, or inactive), a list of objectives, and can reference Characters, Locations, and Items.
 
